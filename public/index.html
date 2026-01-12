@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LengwayBook</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>LengwayBook</h1>
+            <p class="subtitle">Делись своими мыслями с миром</p>
+        </header>
+
+        <section class="create-blog">
+            <h2>Написать блог</h2>
+            <form id="blogForm">
+                <div class="form-group">
+                    <label for="title">Название</label>
+                    <input type="text" id="title" name="title" placeholder="Введите название блога..." required>
+                </div>
+                <div class="form-group">
+                    <label for="author">Автор</label>
+                    <input type="text" id="author" name="author" placeholder="Ваше имя...">
+                </div>
+                <div class="form-group">
+                    <label for="body">Текст блога</label>
+                    <textarea id="body" name="body" rows="6" placeholder="О чём вы хотите рассказать..." required></textarea>
+                </div>
+                <button type="submit" class="btn-submit">Опубликовать</button>
+            </form>
+        </section>
+
+        <section class="blogs-section">
+            <h2>Последние блоги</h2>
+            <div id="blogsContainer" class="blogs-container">
+                <p class="loading">Загрузка блогов...</p>
+            </div>
+        </section>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
